@@ -1,0 +1,21 @@
+{
+  "id": "94",
+  "slug": "deepcards",
+  "name": "365 Deep Question Cards",
+  "tagline": "Swipe through 365 curated conversation starters across Fun, Deep, Future, and Travel decks offline.",
+  "category": "lifestyle",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://deepcards.004044.xyz",
+  "secondaryUrl": "https://deepcards.004044.xyz",
+  "related": [
+    "91",
+    "92",
+    "98"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}

@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "94",
+  APP_SLUG: "deepcards",
+  APP_NAME: "365 Deep Question Cards",
+  APP_SHORT_NAME: "DeepCards",
+  APP_TAGLINE: "Swipe through 365 curated conversation starters across Fun, Deep, Future, and Travel decks offline.",
+  CATEGORY: "lifestyle",
+  DEFAULT_THEME: "editorial-warm" as Theme,
 };
